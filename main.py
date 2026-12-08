@@ -1,4 +1,4 @@
-"""Office joke: the minutes are a second job."""
+"""Office joke entry: the minutes are a second job."""
 
 import os
 from pathlib import Path
